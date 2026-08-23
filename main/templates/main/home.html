@@ -1,0 +1,110 @@
+{% extends 'main/base.html' %}
+{% load static %}
+
+{% block title %}Home - Anika{% endblock %}
+
+{% block content %}
+
+<!-- Hero Section -->
+<section class="hero">
+    <div class="profile-image">
+    <img src="{% static 'main/images/profile.jpg' %}" alt="Anika">
+</div>
+    <div class="hero-content">
+
+        <p class="intro">Hello, I'm</p>
+
+        <h1>Anika</h1>
+
+        <h2>Computer Science & Engineering Student</h2>
+
+        <p class="hero-text">
+            I am a CSE student passionate about software development,
+            web development and building useful digital solutions.
+        </p>
+
+        <div class="hero-buttons">
+
+            <a class="button" href="{% url 'projects' %}">
+                View My Projects
+            </a>
+
+            <a class="button secondary-button" href="#skills">
+                My Skills
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- Skills Section -->
+<section class="skills" id="skills">
+
+    <h2>My Skills</h2>
+
+    <p class="section-description">
+        Technologies and tools I am learning and working with.
+    </p>
+
+    <div class="skill-list">
+
+        <span>Python</span>
+        <span>Django</span>
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>JavaScript</span>
+        <span>Git & GitHub</span>
+
+    </div>
+
+</section>
+
+<section class="about" id="about">
+
+    <h2>About Me</h2>
+
+    <p>
+        I am a Computer Science and Engineering student passionate about
+        software development and web technologies. I enjoy learning new
+        technologies and building practical projects to improve my skills.
+    </p>
+
+    <p>
+        My current focus is on Python, Django, web development and
+        problem solving. My goal is to become a skilled software engineer
+        and build useful, real-world applications.
+    </p>
+
+</section>
+
+<section class="contact" id="contact">
+
+    <h2>Contact Me</h2>
+
+    <p>
+        Interested in working together or discussing a project?
+        Feel free to get in touch with me.
+    </p>
+
+    <div class="contact-info">
+
+        <p>
+            <strong>Email:</strong>
+            anika@gmail.com
+        </p>
+
+        <p>
+            <strong>GitHub:</strong>
+            <a href="https://github.com/" target="_blank">
+                GitHub Profile
+            </a>
+        </p>
+
+    </div>
+
+</section>
+
+{% endblock %}

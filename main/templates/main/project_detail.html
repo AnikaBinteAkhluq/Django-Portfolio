@@ -1,0 +1,37 @@
+{% extends 'main/base.html' %}
+
+{% block title %}{{ project.title }} - Anika{% endblock %}
+
+{% block content %}
+
+<section class="project-detail">
+
+    <h1>{{ project.title }}</h1>
+
+    <div class="project-info">
+
+        <h2>About This Project</h2>
+
+        <p>
+            {{ project.description }}
+        </p>
+
+        <h3>Technologies</h3>
+
+        <p>
+            {{ project.technology }}
+        </p>
+
+        <a class="button" href="{{ project.github_link }}" target="_blank">
+            View on GitHub
+        </a>
+
+        <a class="button secondary-button" href="{% url 'projects' %}">
+            Back to Projects
+        </a>
+
+    </div>
+
+</section>
+
+{% endblock %}

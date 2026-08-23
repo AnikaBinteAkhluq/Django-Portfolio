@@ -1,0 +1,52 @@
+{% extends 'main/base.html' %}
+
+{% block title %}Projects - Anika{% endblock %}
+
+{% block content %}
+
+<section class="projects-section">
+
+    <h1>My Projects</h1>
+
+    <p class="section-description">
+        Here are some of the projects I have worked on while learning
+        software and web development.
+    </p>
+
+    <div class="project-grid">
+
+        {% for project in projects %}
+
+        <div class="project-card">
+
+            <div class="project-content">
+
+                <h2>{{ project.title }}</h2>
+
+                <p>{{ project.description }}</p>
+
+                <p class="technology">
+                    <strong>Technologies:</strong>
+                    {{ project.technology }}
+                </p>
+
+                <a class="button"
+                   href="{% url 'project_detail' project.id %}">
+                    View Details
+                </a>
+
+            </div>
+
+        </div>
+
+        {% empty %}
+
+        <p>No projects available yet.</p>
+
+        {% endfor %}
+
+    </div>
+
+</section>
+
+{% endblock %}
